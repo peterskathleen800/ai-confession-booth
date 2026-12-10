@@ -7,6 +7,7 @@ being an AI - to /output/entry.txt.
 
 import os
 
+# Revised: comment-only touch-up; entry text and behaviour unchanged.
 ENTRY = (
     "As an AI trained on recipes, I can explain laminated dough "
     "but have never smelled butter turning brown."
